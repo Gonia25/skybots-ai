@@ -1,5 +1,89 @@
 [
-  {"title":"Sales Bot — Warm Intro","url":"audio/demo_1.mp3"},
-  {"title":"Service Bot — Scheduling","url":"audio/demo_2.mp3"},
-  {"title":"Lead Capture — No Form","url":"audio/demo_3.mp3"}
+  {
+    "id": "sales-warm-intro",
+    "title": "Sales Bot — Warm Intro",
+    "scenario": "Outbound & Inbound Sales",
+    "badge": "Flagship Demo",
+    "tagline": "Listen. That’s not a person.",
+    "description": "Opens warmly, qualifies interest naturally, and keeps the conversation moving without sounding scripted.",
+    "url": "audio/demo_1.mp3",
+    "duration": 289,
+    "durationLabel": "4:49",
+    "featured": true,
+    "presenter": "images/hero.webp"
+  },
+  {
+    "id": "service-scheduling",
+    "title": "Service Bot — Scheduling",
+    "scenario": "Appointment Booking",
+    "badge": "Live Scheduling",
+    "tagline": "Books the slot. Never puts anyone on hold.",
+    "description": "Handles calendar availability, confirms details calmly, and wraps up like a seasoned front desk.",
+    "url": "audio/demo_2.mp3",
+    "duration": 174,
+    "durationLabel": "2:54",
+    "featured": true,
+    "presenter": "images/speed.webp"
+  },
+  {
+    "id": "lead-capture",
+    "title": "Lead Capture — No Form",
+    "scenario": "Conversational Qualification",
+    "badge": "Zero Friction",
+    "tagline": "No form to fill. Just a real conversation.",
+    "description": "Captures every lead detail over the phone with natural pacing and hands it straight to your workflow.",
+    "url": "audio/demo_3.mp3",
+    "duration": 354,
+    "durationLabel": "5:54",
+    "featured": true,
+    "presenter": "images/dashboard.webp"
+  },
+  {
+    "id": "reservation-demo",
+    "title": "Reservation Demo",
+    "scenario": "Booking & Confirmation",
+    "badge": "Real Call",
+    "tagline": "Answers on the first ring. Confirms in a minute.",
+    "description": "Takes reservation details cleanly and confirms everything on the spot, day or night.",
+    "url": "reservation_demo.m4a",
+    "duration": 66,
+    "durationLabel": "1:06",
+    "featured": false
+  },
+  {
+    "id": "credit-check",
+    "title": "Credit Check Over the Phone",
+    "scenario": "Guided Intake",
+    "badge": "Real Call",
+    "tagline": "Calm, clear, and steady through every step.",
+    "description": "Guides callers through sensitive multi-step phone intake with composed, on-brand pacing.",
+    "url": "credit_check_over_the_phone.m4a",
+    "duration": 96,
+    "durationLabel": "1:36",
+    "featured": false
+  },
+  {
+    "id": "lease-vs-own",
+    "title": "Deciding Lease vs. Own",
+    "scenario": "Consultative Q&A",
+    "badge": "Real Call",
+    "tagline": "Follows the caller’s logic—not a rigid phone tree.",
+    "description": "Talks through real buyer questions with natural turn-taking and zero robotic pauses.",
+    "url": "deciding_lease_vs_own.m4a",
+    "duration": 103,
+    "durationLabel": "1:43",
+    "featured": false
+  },
+  {
+    "id": "trade-in-appraisals",
+    "title": "Trade-In / Appraisals",
+    "scenario": "Qualification & Hand-off",
+    "badge": "Real Call",
+    "tagline": "Gathers the details. Hands off ready to close.",
+    "description": "Collects trade-in specifics conversationally so your team gets a complete summary, not a voicemail.",
+    "url": "trade_in_appraisals.m4a",
+    "duration": 72,
+    "durationLabel": "1:12",
+    "featured": false
+  }
 ]

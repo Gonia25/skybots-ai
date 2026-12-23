@@ -2,202 +2,582 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Skybots – AI Voice Bots</title>
-  <meta name="description" content="Skybots voice bots: answer, qualify, schedule, and hand-off—24/7, on-brand." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skybots — AI Voice Bots</title>
+  <meta name="description" content="Hear Skybots AI voice bots in action. Answer, qualify, schedule, and hand-off—24/7, on-brand." />
   <link rel="icon" href="images/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="images/icon-180.png">
   <meta name="theme-color" content="#000000">
-  <meta property="og:title" content="Skybots – AI Voice Bots">
-  <meta property="og:description" content="Answer. Qualify. Schedule. Close. Your 24/7 digital rep.">
+  <meta property="og:title" content="Skybots — AI Voice Bots">
+  <meta property="og:description" content="Listen. That’s not a person. Answer. Qualify. Schedule. Close. Your 24/7 digital rep.">
   <meta property="og:type" content="website">
-  <!-- Update OG metadata to live domain -->
   <meta property="og:url" content="https://skybots.ai/">
   <meta property="og:image" content="https://skybots.ai/images/hero.webp">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="images/hero.webp" as="image" fetchpriority="high">
   <link rel="stylesheet" href="styles.css" />
-  <!-- Cache-busted script to ensure new JS loads immediately -->
-  <script defer src="app.js?v=8"></script>
+  <script defer src="app.js"></script>
+  <link rel="canonical" href="https://skybots.ai/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Skybots",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web, Telephony",
+    "url": "https://skybots.ai/",
+    "description": "AI voice bots that answer, qualify, schedule, and hand-off calls 24/7, on-brand.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Skybots",
+      "url": "https://skybots.ai/"
+    }
+  }
+  </script>
 </head>
 <body>
-  <!-- Always-dark sticky nav -->
-  <header class="nav">
-    <a class="brand" href="#">Skybots</a>
-    <nav class="nav-links">
-      <a href="#demos-inline">Audio Demos</a>
-      <a href="#features">Features</a>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <div id="audio-announcer" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  <header class="global-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#top" aria-label="Skybots Home">
+        <svg class="brand-mark" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="5" stroke="currentColor" stroke-width="2"/>
+          <circle cx="9.5" cy="12" r="1.5" fill="currentColor"/>
+          <circle cx="14.5" cy="12" r="1.5" fill="currentColor"/>
+        </svg>
+        <span>Skybots</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#demos">Listen</a>
+        <a href="#spotlight">Spotlight</a>
+        <a href="#more-demos">All 7 Calls</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#plans">Plans</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <a href="#demos">Listen to Demos</a>
+      <a href="#spotlight">Scheduling Spotlight</a>
+      <a href="#more-demos">All 7 Real Calls</a>
+      <a href="#capabilities">Capabilities</a>
       <a href="#plans">Plans</a>
-      <a class="cta" href="#contact">Talk to Sales</a>
-    </nav>
+      <a href="#contact">Talk to Sales</a>
+    </div>
   </header>
 
-  <main>
-    <!-- HERO -->
-    <section class="section dark hero" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <h1 id="hero-title">A highly intelligent<br>voice bot—family-friendly fast.</h1>
-          <p class="hero-sub">Answer. Qualify. Schedule. Close. Your 24/7 digital rep.</p>
-          <div class="hero-cta">
-            <a class="btn primary" href="#demos-inline">Listen to demos</a>
-            <a class="btn ghost" href="#demos-inline">See how it works</a>
-          </div>
-        </div>
-        <figure class="hero-media">
-          <img src="images/hero.webp" alt="Youthful friendly service robot presenting an audio waveform."
-               width="1600" height="900" decoding="async">
-        </figure>
+  <!-- APPLE-STYLE LOCAL STICKY CHAPTER NAV -->
+  <nav class="local-nav" aria-label="Product chapters">
+    <div class="local-nav-inner">
+      <a class="local-nav-title" href="#top">Skybots Voice</a>
+      <div class="local-nav-links">
+        <a href="#demos" data-spy="demos">Flagship Demos</a>
+        <a href="#spotlight" data-spy="spotlight">Spotlight</a>
+        <a href="#more-demos" data-spy="more-demos">All 7 Calls</a>
+        <a href="#capabilities" data-spy="capabilities">Capabilities</a>
+        <a href="#plans" data-spy="plans">Plans</a>
+        <a class="local-nav-cta" href="#contact">Get started</a>
       </div>
-    </section>
+    </div>
+  </nav>
 
-    <!-- FEATURES: Slab #1 (light) — demos embedded on the left -->
-    <section id="features" class="section light" aria-label="Highlights">
-      <div class="container panel">
-        <div class="copy">
-          <h2>Natural. Fast. On-brand.</h2>
-          <p>Latency-tuned speech with calm, human-like pacing and your exact tone.</p>
+  <!-- APPLE ANNOUNCEMENT RIBBON -->
+  <div class="ribbon" role="region" aria-label="Audio demo highlight">
+    <p>Hear 7 real Skybots voice-bot calls—from warm sales intros to live scheduling. <button type="button" class="ribbon-link" data-quick-play="0">Press play <span aria-hidden="true">›</span></button></p>
+  </div>
 
-          <!-- Inline demos block -->
-          <div id="demos-inline" class="demos-inline" aria-label="Audio demos">
-            <h3 class="demos-title">Audio demos</h3>
-            <div id="audio-list" class="demo-list" role="list" aria-describedby="demos-inline">
-              <!-- JS injects three stacked demo bars here -->
-              <div class="skeleton bar"></div>
-              <div class="skeleton bar"></div>
-              <div class="skeleton bar"></div>
+  <main id="top">
+    <!-- FLAGSHIP HERO: THE VOICE DEMO IS THE PRODUCT -->
+    <section class="billboard dark hero-billboard" aria-labelledby="hero-title">
+      <div class="container hero-stack">
+        <p class="eyebrow">Skybots Voice</p>
+        <h1 id="hero-title" class="display-xl">Listen.<br>That’s not a person.</h1>
+        <p class="lead">An AI voice bot that answers, qualifies, schedules, and closes—with natural flow that sounds strikingly real. Press play and hear for yourself.</p>
+
+        <!-- Hero Flagship Demo Player Stage -->
+        <div class="hero-demo-stage" data-demo-card="0" id="hero-demo-stage">
+          <div class="hero-player-card">
+            <div class="hero-switcher" role="tablist" aria-label="Quick audition demos">
+              <button class="switch-pill is-active" type="button" role="tab" aria-selected="true" data-hero-track="0">Sales Intro</button>
+              <button class="switch-pill" type="button" role="tab" aria-selected="false" data-hero-track="1">Scheduling</button>
+              <button class="switch-pill" type="button" role="tab" aria-selected="false" data-hero-track="2">Lead Capture</button>
+              <button class="switch-pill" type="button" role="tab" aria-selected="false" data-hero-track="3">Reservation</button>
+            </div>
+
+            <div class="hero-player-meta">
+              <div class="status-line">
+                <span class="pill-badge" id="hero-badge">Flagship Demo · Outbound &amp; Inbound Sales</span>
+                <span class="live-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+              </div>
+              <h2 class="hero-track-title" id="hero-track-title">Sales Bot — Warm Intro</h2>
+              <p class="hero-track-sub" id="hero-track-sub">Opens warmly, qualifies interest naturally, and keeps the conversation moving without sounding scripted.</p>
+            </div>
+
+            <div class="studio-player dark-player" id="hero-player-wrap" data-player-idx="0">
+              <button class="play-btn-lg" type="button" data-play="0" id="hero-play-btn" aria-label="Play Sales Bot — Warm Intro">
+                <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><polygon points="4,2 14,8 4,14"/></svg>
+              </button>
+              <div class="waveform-col">
+                <div class="waveform-bars" data-wave="0" id="hero-wave" role="slider" tabindex="0" aria-label="Audio progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+                <div class="player-meta-row">
+                  <span class="timecode"><span data-cur="0" id="hero-cur">0:00</span> <span class="sep">/</span> <span data-dur="0" id="hero-dur">4:49</span></span>
+                  <button class="speed-pill" type="button" data-speed-toggle aria-label="Playback speed">1×</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-cta-inline">
+              <a class="link-chevron" href="#demos">Explore all 7 recordings <span aria-hidden="true">›</span></a>
+              <a class="link-chevron" href="#contact">Put Skybots on your line <span aria-hidden="true">›</span></a>
             </div>
           </div>
-        </div>
 
-        <img src="images/speed.webp"
-             alt="Robot hand indicating a glass tile with ultra-low latency waveform."
-             width="1600" height="1066" loading="lazy" decoding="async">
+          <figure class="hero-presenter">
+            <img src="images/hero.webp" alt="Skybots mascot presenting the live voice waveform." width="1600" height="900" decoding="async" fetchpriority="high">
+          </figure>
+        </div>
       </div>
     </section>
 
-    <!-- FEATURES: Slab #2 (dark) -->
-    <section class="section dark">
-      <div class="container panel">
-        <div class="copy">
-          <h2>Plugs into anything.</h2>
-          <p>Calendars, CRMs, forms, spreadsheets, webhooks, analytics—no human routing.</p>
+    <!-- FEATURED DEMO SHOWCASE TILES (WITH ROBOT PRESENTERS) -->
+    <section id="demos" class="billboard light demos-showcase" aria-labelledby="demos-title">
+      <div class="container wide">
+        <div class="section-header centered" data-reveal>
+          <p class="eyebrow">Hear the difference</p>
+          <h2 id="demos-title" class="display-lg">Don’t take our word for it.<br>Press play.</h2>
+          <p class="body-lg muted">Three flagship voice bots—each handling real conversations, natural turn-taking, and scheduling on its own.</p>
         </div>
-        <img src="images/integrations.webp"
-             alt="Friendly robot surrounded by neutral system glyphs for integrations."
-             width="1600" height="1066" loading="lazy" decoding="async">
+
+        <div class="featured-demo-grid" id="featured-demo-grid"></div>
       </div>
     </section>
 
-    <!-- FEATURES: Slab #3 (light) -->
-    <section class="section light">
-      <div class="container panel">
-        <div class="copy">
-          <h2>Scales without drift.</h2>
-          <p>Throughout peak hours, consistent voice, and guardrails that actually hold.</p>
+    <!-- SECONDARY FULL-BLEED DEMO BILLBOARD (APPLE SECOND-HERO TREATMENT) -->
+    <section id="spotlight" class="billboard dark spotlight-billboard" aria-labelledby="spotlight-title">
+      <div class="container wide">
+        <div class="spotlight-stage" data-reveal data-demo-card="1">
+          <div class="spotlight-copy">
+            <div class="status-line">
+              <span class="pill-badge">Featured Call · Service Bot</span>
+              <span class="live-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <h2 id="spotlight-title" class="display-lg">Books the slot.<br>Never puts anyone on hold.</h2>
+            <p class="body-lg muted-dark">Listen to Service Bot handle a live scheduling call from greeting to confirmed time slot—calm, fast, and completely on-brand.</p>
+            <div class="studio-player dark-player spotlight-player">
+              <button class="play-btn-lg" type="button" data-play="1" aria-label="Play Service Bot — Scheduling">
+                <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><polygon points="4,2 14,8 4,14"/></svg>
+              </button>
+              <div class="waveform-col">
+                <div class="waveform-bars" data-wave="1" id="spotlight-wave" role="slider" tabindex="0" aria-label="Seek Service Bot — Scheduling" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+                <div class="player-meta-row">
+                  <span class="timecode"><span data-cur="1">0:00</span> <span class="sep">/</span> <span data-dur="1">2:54</span></span>
+                  <button class="speed-pill" type="button" data-speed-toggle aria-label="Playback speed">1×</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figure class="spotlight-presenter">
+            <img src="images/speed.webp" alt="Robot presenter highlighting an ultra-low latency audio waveform." width="1600" height="1066" loading="lazy" decoding="async">
+          </figure>
         </div>
-        <img src="images/dashboard.webp"
-             alt="Dark analytics dashboard for voice bot with throughput and answer rate."
-             width="1600" height="1066" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <!-- ALL REAL-WORLD CALL DEMOS (4 ADDITIONAL REAL RECORDINGS) -->
+    <section id="more-demos" class="billboard dark more-demos" aria-labelledby="more-demos-title">
+      <div class="container wide">
+        <div class="section-header centered" data-reveal>
+          <p class="eyebrow">More Live Scenarios</p>
+          <h2 id="more-demos-title" class="display-lg">Four more calls.<br>Same natural flow.</h2>
+          <p class="body-lg muted-dark">Reservations, credit checks, lease vs. own, and trade-in appraisals—every one handled conversationally.</p>
+        </div>
+
+        <div class="scenario-demo-grid" id="scenario-demo-grid"></div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES 2-UP APPLE BENTO -->
+    <section id="capabilities" class="billboard white bento-section" aria-labelledby="cap-title">
+      <div class="container wide">
+        <div class="section-header centered" data-reveal>
+          <p class="eyebrow">Built for every call</p>
+          <h2 id="cap-title" class="display-lg">Answer. Qualify. Schedule. Close.</h2>
+          <p class="body-lg muted">Your 24/7 digital rep—latency-tuned, on-brand, and connected to your stack.</p>
+        </div>
+
+        
+        <div class="four-pillars" data-reveal aria-label="Core workflow">
+          <div class="pillar-item">
+            <span class="pillar-num">01</span>
+            <h3>Answer</h3>
+            <p>Picks up 24/7 with calm, natural pacing—no hold music, no phone tree.</p>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">02</span>
+            <h3>Qualify</h3>
+            <p>Asks the right questions conversationally and captures structured details.</p>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">03</span>
+            <h3>Schedule</h3>
+            <p>Checks availability and books confirmed slots directly into your calendar.</p>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">04</span>
+            <h3>Close</h3>
+            <p>Hands off clean transcripts, summaries, and webhook updates to your team.</p>
+          </div>
+        </div>
+
+        <div class="bento-grid" data-reveal>
+          <article class="bento-tile dark-tile">
+            <div class="bento-copy">
+              <p class="eyebrow">Voice Quality</p>
+              <h3>Natural. Fast. On-brand.</h3>
+              <p>Latency-tuned speech with calm, human-like pacing and your exact tone.</p>
+              <a class="link-chevron" href="#demos">Listen to demos <span aria-hidden="true">›</span></a>
+            </div>
+            <figure class="bento-media dark-blend">
+              <img src="images/speed.webp" alt="Robot hand indicating an ultra-low latency audio waveform." width="1600" height="1066" loading="lazy" decoding="async">
+            </figure>
+          </article>
+
+          <article class="bento-tile studio-white-tile">
+            <div class="bento-copy">
+              <p class="eyebrow">Integrations</p>
+              <h3>Plugs into anything.</h3>
+              <p>Calendars, CRMs, forms, spreadsheets, webhooks, analytics—no human routing.</p>
+              <a class="link-chevron" href="#plans">See plans <span aria-hidden="true">›</span></a>
+            </div>
+            <figure class="bento-media white-blend">
+              <img src="images/integrations.webp" alt="Skybots mascot surrounded by minimal integration icons." width="1600" height="1066" loading="lazy" decoding="async">
+            </figure>
+          </article>
+
+          <article class="bento-tile dark-tile span-2">
+            <div class="bento-copy">
+              <p class="eyebrow">Reliability</p>
+              <h3>Scales without drift.</h3>
+              <p>Throughout peak hours, consistent voice, and guardrails that actually hold.</p>
+              <a class="link-chevron" href="#contact">Talk to sales <span aria-hidden="true">›</span></a>
+            </div>
+            <figure class="bento-media dark-blend">
+              <img src="images/dashboard.webp" alt="Dark analytics dashboard showing voice bot throughput and answer rate." width="1600" height="1066" loading="lazy" decoding="async">
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REPEAT FLAGSHIP DEMO CALLOUT -->
+    <section class="billboard dark reprise-band" aria-label="Quick listen reprise">
+      <div class="container">
+        <div class="reprise-card" data-reveal>
+          <div class="reprise-copy">
+            <p class="eyebrow">Still skeptical?</p>
+            <h2 class="display-md">Give it ten seconds.</h2>
+            <p class="body-lg muted-dark">Start with the 66-second Reservation Demo or jump into a full scheduling call.</p>
+          </div>
+          <div class="reprise-actions">
+            <button class="btn btn-primary" type="button" data-quick-play="3">Play Reservation Demo (1:06)</button>
+            <button class="btn btn-outline-light" type="button" data-quick-play="1">Play Scheduling Demo (2:54)</button>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- PLANS -->
-    <section id="plans" class="section light" aria-labelledby="plans-title">
+    <section id="plans" class="billboard light" aria-labelledby="plans-title">
       <div class="container">
-        <h2 id="plans-title">Plans that match your rollout</h2>
-        <p class="muted">Start now. Scale when you’re ready.</p>
+        <div class="section-header centered" data-reveal>
+          <p class="eyebrow">Plans</p>
+          <h2 id="plans-title" class="display-lg">Plans that match your rollout.</h2>
+          <p class="body-lg muted">Start now. Scale when you’re ready.</p>
+        </div>
 
-        <div class="cards three">
-          <article class="card">
-            <h3>Starter</h3>
-            <p class="sub">Pilot a single bot in one channel.</p>
-            <ul>
-              <li>1 voice bot, 1 number</li>
-              <li>Basic transcripts & summaries</li>
-              <li>Email hand-offs</li>
+        <div class="plan-grid" data-reveal>
+          <article class="plan-card">
+            <div class="plan-head">
+              <span class="plan-tier">Single Channel</span>
+              <h3>Starter</h3>
+              <p class="plan-sub">Pilot a single bot in one channel.</p>
+            </div>
+            <ul class="plan-list">
+              <li><span class="check" aria-hidden="true">✓</span>1 voice bot, 1 number</li>
+              <li><span class="check" aria-hidden="true">✓</span>Basic transcripts &amp; summaries</li>
+              <li><span class="check" aria-hidden="true">✓</span>Email hand-offs</li>
             </ul>
-            <div class="actions">
-              <a href="#contact" class="btn primary">Start free</a>
-              <a href="#compare" class="btn ghost">Compare plans</a>
+            <div class="plan-actions">
+              <a href="#contact" class="btn btn-primary" data-select-plan="Starter">Contact us for pricing</a>
+              <a href="#compare" class="link-chevron-sm">Compare plans <span aria-hidden="true">›</span></a>
             </div>
           </article>
 
-          <article class="card accent">
-            <h3>Growth</h3>
-            <p class="sub">Multi-bot, CRM/webhook integration.</p>
-            <ul>
-              <li>Multiple bots & numbers</li>
-              <li>CRM/webhook sync</li>
-              <li>SLA support</li>
+          <article class="plan-card featured">
+            <div class="plan-head">
+              <span class="plan-badge">Most Popular</span>
+              <h3>Growth</h3>
+              <p class="plan-sub">Multi-bot, CRM/webhook integration.</p>
+            </div>
+            <ul class="plan-list">
+              <li><span class="check" aria-hidden="true">✓</span>Multiple bots &amp; numbers</li>
+              <li><span class="check" aria-hidden="true">✓</span>CRM/webhook sync</li>
+              <li><span class="check" aria-hidden="true">✓</span>SLA support</li>
             </ul>
-            <div class="actions">
-              <a href="#contact" class="btn primary">Talk to sales</a>
-              <a href="#compare" class="btn ghost">Compare plans</a>
+            <div class="plan-actions">
+              <a href="#contact" class="btn btn-primary" data-select-plan="Growth">Contact us for pricing</a>
+              <a href="#compare" class="link-chevron-sm">Compare plans <span aria-hidden="true">›</span></a>
             </div>
           </article>
 
-          <article class="card">
-            <h3>Enterprise</h3>
-            <p class="sub">Security, compliance, and scale.</p>
-            <ul>
-              <li>SSO, audit trails</li>
-              <li>Dedicated success manager</li>
-              <li>Custom routing & guardrails</li>
+          <article class="plan-card">
+            <div class="plan-head">
+              <span class="plan-tier">Full Scale</span>
+              <h3>Enterprise</h3>
+              <p class="plan-sub">Security, compliance, and scale.</p>
+            </div>
+            <ul class="plan-list">
+              <li><span class="check" aria-hidden="true">✓</span>SSO, audit trails</li>
+              <li><span class="check" aria-hidden="true">✓</span>Dedicated success manager</li>
+              <li><span class="check" aria-hidden="true">✓</span>Custom routing &amp; guardrails</li>
             </ul>
-            <div class="actions">
-              <a href="#contact" class="btn primary">Contact us</a>
-              <a href="#compare" class="btn ghost">Compare plans</a>
+            <div class="plan-actions">
+              <a href="#contact" class="btn btn-primary" data-select-plan="Enterprise">Contact us for pricing</a>
+              <a href="#compare" class="link-chevron-sm">Compare plans <span aria-hidden="true">›</span></a>
             </div>
           </article>
         </div>
 
-        <div id="compare" class="compare">
-          <details>
-            <summary>See plan comparison</summary>
-            <table aria-label="Plan comparison">
-              <thead><tr><th>Feature</th><th>Starter</th><th>Growth</th><th>Enterprise</th></tr></thead>
-              <tbody>
-                <tr><td>Bots & numbers</td><td>1 / 1</td><td>Multi / Multi</td><td>Unlimited</td></tr>
-                <tr><td>Transcripts</td><td>Basic</td><td>Enhanced</td><td>Advanced + export</td></tr>
-                <tr><td>Integrations</td><td>Email</td><td>CRM/Webhooks</td><td>Custom</td></tr>
-                <tr><td>Support</td><td>Community</td><td>SLA</td><td>Dedicated</td></tr>
-                <tr><td>Compliance</td><td>—</td><td>—</td><td>SSO/Audit</td></tr>
-              </tbody>
-            </table>
+        <div id="compare" class="compare-wrap" data-reveal>
+          <details class="compare-details" open>
+            <summary>
+              <span>Compare all plan capabilities</span>
+              <span class="summary-chevron" aria-hidden="true">⌄</span>
+            </summary>
+            <div class="table-scroll">
+              <table class="compare-table" aria-label="Plan comparison">
+                <thead>
+                  <tr>
+                    <th>Capability</th>
+                    <th>Starter</th>
+                    <th class="col-featured">Growth</th>
+                    <th>Enterprise</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Bots &amp; phone numbers</td><td>1 bot / 1 number</td><td class="col-featured">Multi / Multi</td><td>Unlimited</td></tr>
+                  <tr><td>Transcripts &amp; summaries</td><td>Basic</td><td class="col-featured">Enhanced</td><td>Advanced + export</td></tr>
+                  <tr><td>Integrations</td><td>Email hand-offs</td><td class="col-featured">CRM &amp; Webhooks</td><td>Custom architecture</td></tr>
+                  <tr><td>Support</td><td>Community</td><td class="col-featured">SLA support</td><td>Dedicated manager</td></tr>
+                  <tr><td>Security &amp; compliance</td><td>Standard</td><td class="col-featured">Standard</td><td>SSO &amp; Audit trails</td></tr>
+                </tbody>
+              </table>
+            </div>
           </details>
         </div>
       </div>
     </section>
 
     <!-- CONTACT -->
-    <section id="contact" class="section dark" aria-labelledby="contact-title">
-      <div class="container contact">
-        <h2 id="contact-title">Get started</h2>
-        <form class="contact-form" action="https://formspree.io/f/your-id" method="POST">
-          <label>Name<input name="name" required></label>
-          <label>Email<input name="email" type="email" required></label>
-          <label>Company<input name="company"></label>
-          <label>Message<textarea name="message" rows="4" placeholder="Tell us what you need automated."></textarea></label>
-          <button class="btn primary" type="submit">Request a callback</button>
-        </form>
+    <section id="contact" class="billboard dark contact-section" aria-labelledby="contact-title">
+      <div class="container wide">
+        <div class="contact-layout" data-reveal>
+          <div class="contact-editorial">
+            <p class="eyebrow">Get Started</p>
+            <h2 id="contact-title" class="display-lg">Put Skybots on your line.</h2>
+            <p class="body-lg muted-dark">Tell us what you need automated—inbound calls, scheduling, lead qualification, or custom routing—and we’ll set up a live callback tailored to your workflow.</p>
+            <div class="contact-steps">
+              <div class="c-step">
+                <span class="c-step-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Share your call flow</strong>
+                  <p>Pick a rollout tier and describe the calls you want answered 24/7.</p>
+                </div>
+              </div>
+              <div class="c-step">
+                <span class="c-step-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Hear your own tone</strong>
+                  <p>We tune pacing, guardrails, and hand-offs to match your exact brand voice.</p>
+                </div>
+              </div>
+              <div class="c-step">
+                <span class="c-step-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Connect your stack</strong>
+                  <p>Plug into calendars, CRMs, forms, spreadsheets, or webhooks—no human routing.</p>
+                </div>
+              </div>
+            </div>
+            <div class="contact-mini-demo">
+              <span>Haven’t pressed play yet?</span>
+              <button type="button" class="link-chevron-inline" data-quick-play="3">Hear the 1:06 Reservation Demo <span aria-hidden="true">›</span></button>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <form class="contact-form" id="contact-form" action="https://formsubmit.co/skybotsai@gmail.com" method="POST" novalidate>
+              <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <div class="field-group">
+                <span class="field-label">Select a rollout plan</span>
+                <div class="plan-selector" role="radiogroup" aria-label="Interested plan">
+                  <input type="hidden" name="plan" id="selected-plan-input" value="Growth">
+                  <button type="button" class="plan-pill" data-plan-choice="Starter" aria-checked="false" role="radio">Starter</button>
+                  <button type="button" class="plan-pill is-selected" data-plan-choice="Growth" aria-checked="true" role="radio">Growth</button>
+                  <button type="button" class="plan-pill" data-plan-choice="Enterprise" aria-checked="false" role="radio">Enterprise</button>
+                </div>
+              </div>
+              <div class="form-row">
+                <label>Name<input name="name" required autocomplete="name" placeholder="Your name"></label>
+                <label>Email<input name="email" type="email" required autocomplete="email" placeholder="you@company.com"></label>
+              </div>
+              <div class="form-row">
+                <label>Phone <span class="opt">(optional)</span><input name="phone" type="tel" autocomplete="tel" placeholder="Phone number"></label>
+                <label>Business <span class="opt">(optional)</span><input name="business" autocomplete="organization" placeholder="Business name"></label>
+              </div>
+              <label>Message<textarea name="message" rows="4" placeholder="Tell us what you need automated."></textarea></label>
+              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></p>
+              <button class="btn btn-primary btn-full btn-lg" type="submit">Request a callback</button>
+              <p class="form-note">No commitment required. We’ll follow up with details and pricing.</p>
+            </form>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- CTA FOOTER IMAGE -->
-    <section class="section dark cta-footer" aria-hidden="true">
-      <img src="images/cta.webp" alt="Minimal desk scene with friendly robot, mic puck, and waveform card."
-           width="1920" height="823" loading="lazy" decoding="async">
+    <!-- CINEMATIC FINALE BILLBOARD -->
+    <section class="finale-billboard" aria-labelledby="finale-title">
+      <img class="finale-bg" src="images/cta.webp" alt="Minimal desk scene with friendly Skybots mascot, mic puck, and waveform card." width="1920" height="823" loading="lazy" decoding="async">
+      <div class="finale-overlay">
+        <div class="container finale-content">
+          <p class="eyebrow">24/7 Voice Automation</p>
+          <h2 id="finale-title" class="display-lg">Press play.<br>Then imagine your phone line.</h2>
+          <div class="finale-ctas">
+            <button class="btn btn-primary" type="button" data-quick-play="0">Play Sales Demo (4:49)</button>
+            <a class="link-chevron" href="#contact">Request a callback <span aria-hidden="true">›</span></a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <nav class="foot-links">
-      <a href="#contact">Contact</a><span>•</span>
-      <a href="#" aria-disabled="true">Privacy</a><span>•</span>
-      <a href="#" aria-disabled="true">Terms</a>
-    </nav>
-    <p>© <span id="year"></span> Skybots. All rights reserved.</p>
+  <!-- PERSISTENT APPLE-STYLE NOW-PLAYING DOCK -->
+  <aside class="now-playing-dock" id="now-playing-dock" aria-label="Now playing" hidden>
+    <div class="dock-inner">
+      <div class="dock-controls">
+        <button class="dock-icon-btn" type="button" id="dock-prev" aria-label="Previous demo">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 3h2v10H3V3zm10 0L6 8l7 5V3z"/></svg>
+        </button>
+        <button class="dock-play-btn" type="button" id="dock-play" aria-label="Play or pause">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><polygon points="4,2 14,8 4,14"/></svg>
+        </button>
+        <button class="dock-icon-btn" type="button" id="dock-next" aria-label="Next demo">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M11 3h2v10h-2V3zM3 3l7 5-7 5V3z"/></svg>
+        </button>
+      </div>
+      <div class="dock-meta">
+        <span class="dock-title" id="dock-title">Sales Bot — Warm Intro</span>
+        <span class="dock-sub" id="dock-sub">Flagship Demo · 0:00 / 4:49</span>
+      </div>
+      <div class="dock-progress-wrap" id="dock-progress-wrap" role="slider" tabindex="0" aria-label="Seek active demo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div class="dock-progress-fill" id="dock-progress-fill"></div>
+      </div>
+      <div class="dock-right">
+        <button class="speed-pill" type="button" data-speed-toggle aria-label="Playback speed">1×</button>
+        <button class="dock-close" type="button" id="dock-close" aria-label="Close player">×</button>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-footnotes">
+        <p>1. All seven audio recordings featured on this page are real Skybots voice-bot demos—Sales Bot, Service Bot, Lead Capture, Reservation, Credit Check, Lease vs. Own, and Trade-In Appraisals.</p>
+        <p>2. Integrations, SLA support, and SSO/audit compliance vary by rollout plan. See plan comparison above for details.</p>
+      </div>
+
+      <div class="footer-directory">
+        <details class="footer-col" open>
+          <summary>Voice Demos</summary>
+          <ul>
+            <li><a href="#top">Sales Bot — Warm Intro</a></li>
+            <li><a href="#spotlight">Service Bot — Scheduling</a></li>
+            <li><a href="#demos">Lead Capture — No Form</a></li>
+            <li><a href="#more-demos">All 7 Real Calls</a></li>
+          </ul>
+        </details>
+        <details class="footer-col" open>
+          <summary>Capabilities</summary>
+          <ul>
+            <li><a href="#capabilities">Natural, Fast Speech</a></li>
+            <li><a href="#capabilities">CRM &amp; Calendar Sync</a></li>
+            <li><a href="#capabilities">Webhooks &amp; Analytics</a></li>
+            <li><a href="#capabilities">Guardrails at Scale</a></li>
+          </ul>
+        </details>
+        <details class="footer-col" open>
+          <summary>Plans</summary>
+          <ul>
+            <li><a href="#plans" data-select-plan="Starter">Starter</a></li>
+            <li><a href="#plans" data-select-plan="Growth">Growth</a></li>
+            <li><a href="#plans" data-select-plan="Enterprise">Enterprise</a></li>
+            <li><a href="#compare">Compare Plans</a></li>
+          </ul>
+        </details>
+        <details class="footer-col" open>
+          <summary>Connect</summary>
+          <ul>
+            <li><a href="#contact">Talk to Sales</a></li>
+            <li><a href="#contact">Request a Callback</a></li>
+            <li><a href="#top">Back to Top ↑</a></li>
+          </ul>
+        </details>
+      </div>
+
+      <div class="footer-legal">
+        <p class="copyright">Copyright © <span id="year"></span> Skybots. All rights reserved.</p>
+        <div class="legal-links">
+          <button type="button" class="legal-btn" data-modal-open="privacy-modal">Privacy Policy</button>
+          <span aria-hidden="true">|</span>
+          <button type="button" class="legal-btn" data-modal-open="terms-modal">Terms of Use</button>
+          <span aria-hidden="true">|</span>
+          <a href="#contact">Contact</a>
+        </div>
+        <span class="footer-region">skybots.ai</span>
+      </div>
+    </div>
   </footer>
+
+  <!-- LEGAL MODAL SHEETS -->
+  <div class="modal-backdrop" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-title" hidden>
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <h3 id="privacy-title">Privacy Policy</h3>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close privacy policy">×</button>
+      </div>
+      <div class="modal-body">
+        <p>Skybots collects only the contact details you voluntarily submit through the callback request form (name, email, phone, business, selected plan, and message) to respond to your inquiry.</p>
+        <p>This site uses no third-party advertising trackers. Full legal privacy terms can be published here prior to production rollout.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="terms-modal" role="dialog" aria-modal="true" aria-labelledby="terms-title" hidden>
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <h3 id="terms-title">Terms of Use</h3>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close terms of use">×</button>
+      </div>
+      <div class="modal-body">
+        <p>Audio demos on skybots.ai are provided to demonstrate Skybots AI voice-bot capabilities. Service levels, custom routing, and compliance options (including SSO and audit trails) are governed by your selected rollout plan.</p>
+        <p>Full legal terms of service can be published here prior to production rollout.</p>
+      </div>
+    </div>
+  </div>
 </body>
 </html>
